@@ -14,8 +14,8 @@ RUN apt-get update && apt-get upgrade -y && apt-get update && apt-get install -y
     autoconf gcc make graphviz aspell ghostscript g++ libtool \
     libnss3-dev libgpgmepp-dev qtbase5-dev libcairo2-dev libboost-dev poppler-utils jq unzip
 
-RUN apt-get install -y python3 python3-venv python3-dev python3-pip curl \
-    && pip3 install unoserver --break-system-packages
+RUN apt-get install -y python3 python3-venv python3-dev python3-pip curl
+    # && pip3 install unoserver --break-system-packages
 
 RUN docker-php-ext-install soap \
     # && docker-php-ext-install opcache \
